@@ -1,0 +1,2265 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@clinic.com",
+      "password": "1234",
+      "role": "admin",
+      "name": "Admin User",
+      "phone": "0100000001",
+      "avatar": ""
+    },
+    {
+      "id": "2",
+      "email": "doctor@clinic.com",
+      "password": "1234",
+      "role": "doctor",
+      "name": "Dr. Ahmed Hassan",
+      "doctorId": "1",
+      "phone": "0100000002",
+      "avatar": ""
+    },
+    {
+      "id": "3",
+      "email": "patient@clinic.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Omar Khaled",
+      "patientId": "1",
+      "phone": "0100000003",
+      "avatar": ""
+    },
+    {
+      "id": "4",
+      "email": "sara@clinic.com",
+      "password": "1234",
+      "role": "doctor",
+      "name": "Dr. Sara Mohamed",
+      "doctorId": "2",
+      "phone": "0100000004",
+      "avatar": ""
+    },
+    {
+      "id": "5",
+      "email": "mona@clinic.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Mona Ali",
+      "patientId": "2",
+      "phone": "0100000005",
+      "avatar": ""
+    },
+    {
+      "id": "6",
+      "email": "dr.khaled@clinic.com",
+      "password": "1234",
+      "role": "doctor",
+      "name": "Dr. Khaled Ibrahim",
+      "doctorId": "3",
+      "phone": "0100000006",
+      "avatar": ""
+    },
+    {
+      "id": "7",
+      "email": "dr.fatma@clinic.com",
+      "password": "1234",
+      "role": "doctor",
+      "name": "Dr. Fatma Nasser",
+      "doctorId": "4",
+      "phone": "0100000007",
+      "avatar": ""
+    },
+    {
+      "id": "8",
+      "email": "dr.youssef@clinic.com",
+      "password": "1234",
+      "role": "doctor",
+      "name": "Dr. Youssef Mahmoud",
+      "doctorId": "5",
+      "phone": "0100000008",
+      "avatar": ""
+    },
+    {
+      "id": "9",
+      "email": "dr.nour@clinic.com",
+      "password": "1234",
+      "role": "doctor",
+      "name": "Dr. Nour El-Din",
+      "doctorId": "6",
+      "phone": "0100000009",
+      "avatar": ""
+    },
+    {
+      "id": "10",
+      "email": "dr.layla@clinic.com",
+      "password": "1234",
+      "role": "doctor",
+      "name": "Dr. Layla Adel",
+      "doctorId": "7",
+      "phone": "0100000010",
+      "avatar": ""
+    },
+    {
+      "id": "11",
+      "email": "dr.tarek@clinic.com",
+      "password": "1234",
+      "role": "doctor",
+      "name": "Dr. Tarek Samir",
+      "doctorId": "8",
+      "phone": "0100000011",
+      "avatar": ""
+    },
+    {
+      "id": "12",
+      "email": "ahmed.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Ahmed Youssef",
+      "patientId": "3",
+      "phone": "0101111111",
+      "avatar": ""
+    },
+    {
+      "id": "13",
+      "email": "fatima.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Fatima Hassan",
+      "patientId": "4",
+      "phone": "0101111112",
+      "avatar": ""
+    },
+    {
+      "id": "14",
+      "email": "mohamed.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Mohamed Saeed",
+      "patientId": "5",
+      "phone": "0101111113",
+      "avatar": ""
+    },
+    {
+      "id": "15",
+      "email": "yasmin.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Yasmin Adel",
+      "patientId": "6",
+      "phone": "0101111114",
+      "avatar": ""
+    },
+    {
+      "id": "16",
+      "email": "karim.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Karim Mostafa",
+      "patientId": "7",
+      "phone": "0101111115",
+      "avatar": ""
+    },
+    {
+      "id": "17",
+      "email": "hana.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Hana Ibrahim",
+      "patientId": "8",
+      "phone": "0101111116",
+      "avatar": ""
+    },
+    {
+      "id": "18",
+      "email": "ali.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Ali Mahmoud",
+      "patientId": "9",
+      "phone": "0101111117",
+      "avatar": ""
+    },
+    {
+      "id": "19",
+      "email": "salma.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Salma Fathy",
+      "patientId": "10",
+      "phone": "0101111118",
+      "avatar": ""
+    },
+    {
+      "id": "20",
+      "email": "hussein.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Hussein Nabil",
+      "patientId": "11",
+      "phone": "0101111119",
+      "avatar": ""
+    },
+    {
+      "id": "21",
+      "email": "nadia.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Nadia Gamal",
+      "patientId": "12",
+      "phone": "0101111120",
+      "avatar": ""
+    },
+    {
+      "id": "22",
+      "email": "amr.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Amr Tamer",
+      "patientId": "13",
+      "phone": "0101111121",
+      "avatar": ""
+    },
+    {
+      "id": "23",
+      "email": "dina.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Dina Sherif",
+      "patientId": "14",
+      "phone": "0101111122",
+      "avatar": ""
+    },
+    {
+      "id": "24",
+      "email": "omar.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Omar Essam",
+      "patientId": "15",
+      "phone": "0101111123",
+      "avatar": ""
+    },
+    {
+      "id": "25",
+      "email": "mariam.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Mariam Wael",
+      "patientId": "16",
+      "phone": "0101111124",
+      "avatar": ""
+    },
+    {
+      "id": "26",
+      "email": "yasser.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Yasser Reda",
+      "patientId": "17",
+      "phone": "0101111125",
+      "avatar": ""
+    },
+    {
+      "id": "27",
+      "email": "rania.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Rania Khaled",
+      "patientId": "18",
+      "phone": "0101111126",
+      "avatar": ""
+    },
+    {
+      "id": "28",
+      "email": "mahmoud.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Mahmoud Ashraf",
+      "patientId": "19",
+      "phone": "0101111127",
+      "avatar": ""
+    },
+    {
+      "id": "29",
+      "email": "sarah.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Sarah Hossam",
+      "patientId": "20",
+      "phone": "0101111128",
+      "avatar": ""
+    },
+    {
+      "id": "30",
+      "email": "khaled.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Khaled Abdelrahman",
+      "patientId": "21",
+      "phone": "0101111129",
+      "avatar": ""
+    },
+    {
+      "id": "31",
+      "email": "noura.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Noura Sami",
+      "patientId": "22",
+      "phone": "0101111130",
+      "avatar": ""
+    },
+    {
+      "id": "32",
+      "email": "tamer.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Tamer Fouad",
+      "patientId": "23",
+      "phone": "0101111131",
+      "avatar": ""
+    },
+    {
+      "id": "33",
+      "email": "aya.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Aya Mohamed",
+      "patientId": "24",
+      "phone": "0101111132",
+      "avatar": ""
+    },
+    {
+      "id": "34",
+      "email": "hassan.patient@gmail.com",
+      "password": "1234",
+      "role": "patient",
+      "name": "Hassan Magdy",
+      "patientId": "25",
+      "phone": "0101111133",
+      "avatar": ""
+    }
+  ],
+  "patients": [
+    {
+      "id": "1",
+      "name": "Omar Khaled",
+      "email": "patient@clinic.com",
+      "phone": "0100000003",
+      "age": 28,
+      "gender": "Male",
+      "bloodType": "A+",
+      "address": "15 El-Tahrir Street, Dokki, Giza",
+      "emergencyContact": "0111111111",
+      "allergies": "Penicillin",
+      "notes": "Diabetes Type 2 - Regular monitoring required",
+      "createdAt": "2024-01-15"
+    },
+    {
+      "id": "2",
+      "name": "Mona Ali",
+      "email": "mona@clinic.com",
+      "phone": "0100000005",
+      "age": 34,
+      "gender": "Female",
+      "bloodType": "O+",
+      "address": "42 Pyramids Road, Giza",
+      "emergencyContact": "0122222222",
+      "allergies": "None",
+      "notes": "Pregnancy follow-up - 2nd trimester",
+      "createdAt": "2024-02-20"
+    },
+    {
+      "id": "3",
+      "name": "Ahmed Youssef",
+      "email": "ahmed.patient@gmail.com",
+      "phone": "0101111111",
+      "age": 52,
+      "gender": "Male",
+      "bloodType": "B+",
+      "address": "78 Corniche El-Nile, Maadi, Cairo",
+      "emergencyContact": "0133333333",
+      "allergies": "Sulfa drugs, Aspirin",
+      "notes": "Hypertension, Coronary artery disease",
+      "createdAt": "2024-01-25"
+    },
+    {
+      "id": "4",
+      "name": "Fatima Hassan",
+      "email": "fatima.patient@gmail.com",
+      "phone": "0101111112",
+      "age": 45,
+      "gender": "Female",
+      "bloodType": "AB+",
+      "address": "23 Salah Salem Street, Heliopolis, Cairo",
+      "emergencyContact": "0144444444",
+      "allergies": "Latex",
+      "notes": "Rheumatoid arthritis - on immunosuppressants",
+      "createdAt": "2024-02-01"
+    },
+    {
+      "id": "5",
+      "name": "Mohamed Saeed",
+      "email": "mohamed.patient@gmail.com",
+      "phone": "0101111113",
+      "age": 38,
+      "gender": "Male",
+      "bloodType": "O-",
+      "address": "56 Ahmed Orabi Street, Mohandessin, Giza",
+      "emergencyContact": "0155555555",
+      "allergies": "Codeine",
+      "notes": "Chronic back pain - lumbar disc herniation",
+      "createdAt": "2024-02-10"
+    },
+    {
+      "id": "6",
+      "name": "Yasmin Adel",
+      "email": "yasmin.patient@gmail.com",
+      "phone": "0101111114",
+      "age": 29,
+      "gender": "Female",
+      "bloodType": "A-",
+      "address": "89 El-Merghany Street, Heliopolis, Cairo",
+      "emergencyContact": "0166666666",
+      "allergies": "Shellfish",
+      "notes": "Polycystic ovary syndrome",
+      "createdAt": "2024-02-15"
+    },
+    {
+      "id": "7",
+      "name": "Karim Mostafa",
+      "email": "karim.patient@gmail.com",
+      "phone": "0101111115",
+      "age": 61,
+      "gender": "Male",
+      "bloodType": "B-",
+      "address": "12 El-Haram Street, Giza",
+      "emergencyContact": "0177777777",
+      "allergies": "None",
+      "notes": "Prostate cancer - post-surgery follow-up",
+      "createdAt": "2024-02-20"
+    },
+    {
+      "id": "8",
+      "name": "Hana Ibrahim",
+      "email": "hana.patient@gmail.com",
+      "phone": "0101111116",
+      "age": 25,
+      "gender": "Female",
+      "bloodType": "O+",
+      "address": "34 Makram Ebeid Street, Nasr City, Cairo",
+      "emergencyContact": "0188888888",
+      "allergies": "Ibuprofen",
+      "notes": "Asthma - uses inhaler daily",
+      "createdAt": "2024-03-01"
+    },
+    {
+      "id": "9",
+      "name": "Ali Mahmoud",
+      "email": "ali.patient@gmail.com",
+      "phone": "0101111117",
+      "age": 47,
+      "gender": "Male",
+      "bloodType": "AB-",
+      "address": "67 El-Thawra Street, Heliopolis, Cairo",
+      "emergencyContact": "0199999999",
+      "allergies": "Contrast dye",
+      "notes": "Kidney stones - recurrent",
+      "createdAt": "2024-03-05"
+    },
+    {
+      "id": "10",
+      "name": "Salma Fathy",
+      "email": "salma.patient@gmail.com",
+      "phone": "0101111118",
+      "age": 33,
+      "gender": "Female",
+      "bloodType": "A+",
+      "address": "90 Abbas El-Akkad Street, Nasr City, Cairo",
+      "emergencyContact": "0102222222",
+      "allergies": "Eggs",
+      "notes": "Thyroid disorder - hypothyroidism",
+      "createdAt": "2024-03-10"
+    },
+    {
+      "id": "11",
+      "name": "Hussein Nabil",
+      "email": "hussein.patient@gmail.com",
+      "phone": "0101111119",
+      "age": 55,
+      "gender": "Male",
+      "bloodType": "O+",
+      "address": "21 El-Batal Ahmed Abdel Aziz, Mohandessin, Giza",
+      "emergencyContact": "0103333333",
+      "allergies": "Morphine",
+      "notes": "Type 1 Diabetes - insulin dependent",
+      "createdAt": "2024-03-15"
+    },
+    {
+      "id": "12",
+      "name": "Nadia Gamal",
+      "email": "nadia.patient@gmail.com",
+      "phone": "0101111120",
+      "age": 42,
+      "gender": "Female",
+      "bloodType": "B+",
+      "address": "45 Shehab Street, Mohandessin, Giza",
+      "emergencyContact": "0104444444",
+      "allergies": "Penicillin, Sulfa",
+      "notes": "Breast cancer survivor - annual screening",
+      "createdAt": "2024-03-20"
+    },
+    {
+      "id": "13",
+      "name": "Amr Tamer",
+      "email": "amr.patient@gmail.com",
+      "phone": "0101111121",
+      "age": 36,
+      "gender": "Male",
+      "bloodType": "A+",
+      "address": "78 El-Nasr Road, Nasr City, Cairo",
+      "emergencyContact": "0105555555",
+      "allergies": "None",
+      "notes": "Sports injury - ACL reconstruction recovery",
+      "createdAt": "2024-03-25"
+    },
+    {
+      "id": "14",
+      "name": "Dina Sherif",
+      "email": "dina.patient@gmail.com",
+      "phone": "0101111122",
+      "age": 31,
+      "gender": "Female",
+      "bloodType": "O-",
+      "address": "23 El-Lasilky Street, Maadi, Cairo",
+      "emergencyContact": "0106666666",
+      "allergies": "Peanuts",
+      "notes": "Migraine disorder - chronic",
+      "createdAt": "2024-04-01"
+    },
+    {
+      "id": "15",
+      "name": "Omar Essam",
+      "email": "omar.patient@gmail.com",
+      "phone": "0101111123",
+      "age": 48,
+      "gender": "Male",
+      "bloodType": "AB+",
+      "address": "56 Road 9, Maadi, Cairo",
+      "emergencyContact": "0107777777",
+      "allergies": "NSAIDs",
+      "notes": "Gastric ulcer - on PPI therapy",
+      "createdAt": "2024-04-05"
+    },
+    {
+      "id": "16",
+      "name": "Mariam Wael",
+      "email": "mariam.patient@gmail.com",
+      "phone": "0101111124",
+      "age": 27,
+      "gender": "Female",
+      "bloodType": "B-",
+      "address": "89 El-Hegaz Street, Heliopolis, Cairo",
+      "emergencyContact": "0108888888",
+      "allergies": "Gluten",
+      "notes": "Celiac disease - strict diet",
+      "createdAt": "2024-04-10"
+    },
+    {
+      "id": "17",
+      "name": "Yasser Reda",
+      "email": "yasser.patient@gmail.com",
+      "phone": "0101111125",
+      "age": 59,
+      "gender": "Male",
+      "bloodType": "O+",
+      "address": "12 Ismail Mohamed Street, Zamalek, Cairo",
+      "emergencyContact": "0109999999",
+      "allergies": "Statins",
+      "notes": "Atrial fibrillation - on anticoagulants",
+      "createdAt": "2024-04-15"
+    },
+    {
+      "id": "18",
+      "name": "Rania Khaled",
+      "email": "rania.patient@gmail.com",
+      "phone": "0101111126",
+      "age": 39,
+      "gender": "Female",
+      "bloodType": "A-",
+      "address": "34 26th July Street, Zamalek, Cairo",
+      "emergencyContact": "0111000000",
+      "allergies": "Dairy",
+      "notes": "Endometriosis - hormone therapy",
+      "createdAt": "2024-04-20"
+    },
+    {
+      "id": "19",
+      "name": "Mahmoud Ashraf",
+      "email": "mahmoud.patient@gmail.com",
+      "phone": "0101111127",
+      "age": 44,
+      "gender": "Male",
+      "bloodType": "B+",
+      "address": "67 Brazil Street, Zamalek, Cairo",
+      "emergencyContact": "0112000000",
+      "allergies": "Erythromycin",
+      "notes": "Sleep apnea - uses CPAP",
+      "createdAt": "2024-04-25"
+    },
+    {
+      "id": "20",
+      "name": "Sarah Hossam",
+      "email": "sarah.patient@gmail.com",
+      "phone": "0101111128",
+      "age": 26,
+      "gender": "Female",
+      "bloodType": "O+",
+      "address": "90 Hassan Sabry Street, Zamalek, Cairo",
+      "emergencyContact": "0113000000",
+      "allergies": "Latex, Nickel",
+      "notes": "Anxiety disorder - therapy and medication",
+      "createdAt": "2024-05-01"
+    },
+    {
+      "id": "21",
+      "name": "Khaled Abdelrahman",
+      "email": "khaled.patient@gmail.com",
+      "phone": "0101111129",
+      "age": 63,
+      "gender": "Male",
+      "bloodType": "AB-",
+      "address": "21 El-Gezira Street, Zamalek, Cairo",
+      "emergencyContact": "0114000000",
+      "allergies": "ACE inhibitors",
+      "notes": "COPD - ex-smoker, oxygen therapy",
+      "createdAt": "2024-05-05"
+    },
+    {
+      "id": "22",
+      "name": "Noura Sami",
+      "email": "noura.patient@gmail.com",
+      "phone": "0101111130",
+      "age": 35,
+      "gender": "Female",
+      "bloodType": "A+",
+      "address": "45 Road 233, Maadi, Cairo",
+      "emergencyContact": "0115000000",
+      "allergies": "Sulfonamides",
+      "notes": "Multiple sclerosis - on disease-modifying therapy",
+      "createdAt": "2024-05-10"
+    },
+    {
+      "id": "23",
+      "name": "Tamer Fouad",
+      "email": "tamer.patient@gmail.com",
+      "phone": "0101111131",
+      "age": 41,
+      "gender": "Male",
+      "bloodType": "O-",
+      "address": "78 Road 105, Maadi, Cairo",
+      "emergencyContact": "0116000000",
+      "allergies": "Tetracycline",
+      "notes": "Gout - dietary management",
+      "createdAt": "2024-05-15"
+    },
+    {
+      "id": "24",
+      "name": "Aya Mohamed",
+      "email": "aya.patient@gmail.com",
+      "phone": "0101111132",
+      "age": 23,
+      "gender": "Female",
+      "bloodType": "B+",
+      "address": "23 El-Ahram Street, Giza",
+      "emergencyContact": "0117000000",
+      "allergies": "None",
+      "notes": "Iron deficiency anemia - supplements",
+      "createdAt": "2024-05-20"
+    },
+    {
+      "id": "25",
+      "name": "Hassan Magdy",
+      "email": "hassan.patient@gmail.com",
+      "phone": "0101111133",
+      "age": 57,
+      "gender": "Male",
+      "bloodType": "A+",
+      "address": "56 Faisal Street, Giza",
+      "emergencyContact": "0118000000",
+      "allergies": "Beta-blockers",
+      "notes": "Parkinson's disease - early stage",
+      "createdAt": "2024-05-25"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "1",
+      "name": "Dr. Ahmed Hassan",
+      "email": "doctor@clinic.com",
+      "specialty": "Dermatology",
+      "phone": "0100000002",
+      "experience": "12 years",
+      "education": "Cairo University Medical School, MD Dermatology",
+      "bio": "Board-certified dermatologist specializing in skin conditions, cosmetic dermatology, and skin cancer screening. Expert in treating eczema, psoriasis, and acne.",
+      "consultationFee": 350,
+      "availableDays": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+      "workingHours": "09:00 - 17:00",
+      "rating": 4.8
+    },
+    {
+      "id": "2",
+      "name": "Dr. Sara Mohamed",
+      "email": "sara@clinic.com",
+      "specialty": "Cardiology",
+      "phone": "0100000004",
+      "experience": "10 years",
+      "education": "Ain Shams University, Fellowship in Interventional Cardiology",
+      "bio": "Interventional cardiologist with expertise in heart catheterization, angioplasty, and preventive cardiology. Specializes in heart failure management.",
+      "consultationFee": 450,
+      "availableDays": ["Sunday", "Monday", "Wednesday", "Thursday"],
+      "workingHours": "10:00 - 18:00",
+      "rating": 4.9
+    },
+    {
+      "id": "3",
+      "name": "Dr. Khaled Ibrahim",
+      "email": "dr.khaled@clinic.com",
+      "specialty": "Orthopedics",
+      "phone": "0100000006",
+      "experience": "18 years",
+      "education": "Alexandria University, Fellowship in Joint Replacement Surgery",
+      "bio": "Senior orthopedic surgeon specializing in joint replacement, sports medicine, and trauma surgery. Expert in minimally invasive techniques.",
+      "consultationFee": 400,
+      "availableDays": ["Sunday", "Tuesday", "Thursday"],
+      "workingHours": "08:00 - 14:00",
+      "rating": 4.7
+    },
+    {
+      "id": "4",
+      "name": "Dr. Fatma Nasser",
+      "email": "dr.fatma@clinic.com",
+      "specialty": "Pediatrics",
+      "phone": "0100000007",
+      "experience": "15 years",
+      "education": "Cairo University, Pediatric Intensive Care Certificate",
+      "bio": "Compassionate pediatrician dedicated to child health from newborns to adolescents. Specializes in developmental pediatrics and childhood immunizations.",
+      "consultationFee": 300,
+      "availableDays": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Saturday"],
+      "workingHours": "09:00 - 15:00",
+      "rating": 4.9
+    },
+    {
+      "id": "5",
+      "name": "Dr. Youssef Mahmoud",
+      "email": "dr.youssef@clinic.com",
+      "specialty": "Neurology",
+      "phone": "0100000008",
+      "experience": "14 years",
+      "education": "Ain Shams University, Fellowship in Epilepsy",
+      "bio": "Neurologist specializing in epilepsy, headache disorders, and neurodegenerative diseases. Uses advanced EEG and imaging diagnostics.",
+      "consultationFee": 500,
+      "availableDays": ["Monday", "Wednesday", "Thursday"],
+      "workingHours": "11:00 - 19:00",
+      "rating": 4.8
+    },
+    {
+      "id": "6",
+      "name": "Dr. Nour El-Din",
+      "email": "dr.nour@clinic.com",
+      "specialty": "Gynecology",
+      "phone": "0100000009",
+      "experience": "11 years",
+      "education": "Kasr Al-Ainy, High-Risk Pregnancy Specialist",
+      "bio": "OB/GYN specializing in high-risk pregnancies, minimally invasive surgery, and reproductive health. Expert in laparoscopic procedures.",
+      "consultationFee": 400,
+      "availableDays": ["Sunday", "Monday", "Tuesday", "Wednesday"],
+      "workingHours": "10:00 - 16:00",
+      "rating": 4.9
+    },
+    {
+      "id": "7",
+      "name": "Dr. Layla Adel",
+      "email": "dr.layla@clinic.com",
+      "specialty": "Psychiatry",
+      "phone": "0100000010",
+      "experience": "9 years",
+      "education": "Cairo University, Cognitive Behavioral Therapy Certification",
+      "bio": "Psychiatrist specializing in anxiety, depression, and trauma disorders. Integrates medication management with psychotherapy approaches.",
+      "consultationFee": 550,
+      "availableDays": ["Sunday", "Tuesday", "Thursday"],
+      "workingHours": "12:00 - 20:00",
+      "rating": 4.7
+    },
+    {
+      "id": "8",
+      "name": "Dr. Tarek Samir",
+      "email": "dr.tarek@clinic.com",
+      "specialty": "General Surgery",
+      "phone": "0100000011",
+      "experience": "20 years",
+      "education": "Alexandria University, FRCS Edinburgh",
+      "bio": "Experienced general surgeon specializing in laparoscopic surgery, hernia repair, and gastrointestinal procedures. Pioneer in minimally invasive techniques.",
+      "consultationFee": 450,
+      "availableDays": ["Sunday", "Monday", "Wednesday", "Thursday"],
+      "workingHours": "08:00 - 14:00",
+      "rating": 4.8
+    }
+  ],
+  "appointments": [
+    {
+      "id": "1",
+      "patientId": "1",
+      "doctorId": "1",
+      "date": "2025-12-20",
+      "time": "09:30",
+      "status": "Completed",
+      "reason": "Skin rash follow-up",
+      "notes": "Patient showing significant improvement",
+      "createdAt": "2025-12-15"
+    },
+    {
+      "id": "2",
+      "patientId": "2",
+      "doctorId": "6",
+      "date": "2025-12-21",
+      "time": "10:00",
+      "status": "Completed",
+      "reason": "Prenatal checkup - 2nd trimester",
+      "notes": "All vitals normal, baby developing well",
+      "createdAt": "2025-12-14"
+    },
+    {
+      "id": "3",
+      "patientId": "3",
+      "doctorId": "2",
+      "date": "2025-12-22",
+      "time": "11:00",
+      "status": "Completed",
+      "reason": "Cardiac evaluation",
+      "notes": "ECG normal, continue current medications",
+      "createdAt": "2025-12-16"
+    },
+    {
+      "id": "4",
+      "patientId": "4",
+      "doctorId": "3",
+      "date": "2025-12-23",
+      "time": "08:30",
+      "status": "Completed",
+      "reason": "Joint pain assessment",
+      "notes": "Recommended physical therapy",
+      "createdAt": "2025-12-17"
+    },
+    {
+      "id": "5",
+      "patientId": "5",
+      "doctorId": "3",
+      "date": "2025-12-24",
+      "time": "09:00",
+      "status": "Completed",
+      "reason": "Back pain consultation",
+      "notes": "MRI ordered for further evaluation",
+      "createdAt": "2025-12-18"
+    },
+    {
+      "id": "6",
+      "patientId": "6",
+      "doctorId": "6",
+      "date": "2025-12-25",
+      "time": "10:30",
+      "status": "Cancelled",
+      "reason": "Gynecological checkup",
+      "notes": "Patient rescheduled",
+      "createdAt": "2025-12-19"
+    },
+    {
+      "id": "7",
+      "patientId": "7",
+      "doctorId": "8",
+      "date": "2025-12-26",
+      "time": "08:00",
+      "status": "Completed",
+      "reason": "Post-surgery follow-up",
+      "notes": "Healing well, stitches removed",
+      "createdAt": "2025-12-20"
+    },
+    {
+      "id": "8",
+      "patientId": "8",
+      "doctorId": "4",
+      "date": "2025-12-26",
+      "time": "09:30",
+      "status": "Scheduled",
+      "reason": "Asthma management",
+      "notes": "",
+      "createdAt": "2025-12-21"
+    },
+    {
+      "id": "9",
+      "patientId": "9",
+      "doctorId": "8",
+      "date": "2025-12-27",
+      "time": "10:00",
+      "status": "Pending",
+      "reason": "Kidney stone evaluation",
+      "notes": "",
+      "createdAt": "2025-12-22"
+    },
+    {
+      "id": "10",
+      "patientId": "10",
+      "doctorId": "1",
+      "date": "2025-12-27",
+      "time": "11:30",
+      "status": "Scheduled",
+      "reason": "Thyroid-related skin issues",
+      "notes": "",
+      "createdAt": "2025-12-22"
+    },
+    {
+      "id": "11",
+      "patientId": "11",
+      "doctorId": "2",
+      "date": "2025-12-28",
+      "time": "10:00",
+      "status": "Pending",
+      "reason": "Diabetes cardiac screening",
+      "notes": "",
+      "createdAt": "2025-12-23"
+    },
+    {
+      "id": "12",
+      "patientId": "12",
+      "doctorId": "2",
+      "date": "2025-12-28",
+      "time": "14:00",
+      "status": "Scheduled",
+      "reason": "Annual cardiac checkup",
+      "notes": "",
+      "createdAt": "2025-12-23"
+    },
+    {
+      "id": "13",
+      "patientId": "13",
+      "doctorId": "3",
+      "date": "2025-12-29",
+      "time": "08:30",
+      "status": "Pending",
+      "reason": "ACL recovery assessment",
+      "notes": "",
+      "createdAt": "2025-12-24"
+    },
+    {
+      "id": "14",
+      "patientId": "14",
+      "doctorId": "5",
+      "date": "2025-12-29",
+      "time": "11:00",
+      "status": "Scheduled",
+      "reason": "Migraine treatment review",
+      "notes": "",
+      "createdAt": "2025-12-24"
+    },
+    {
+      "id": "15",
+      "patientId": "15",
+      "doctorId": "8",
+      "date": "2025-12-29",
+      "time": "13:00",
+      "status": "Pending",
+      "reason": "Gastric ulcer follow-up",
+      "notes": "",
+      "createdAt": "2025-12-24"
+    },
+    {
+      "id": "16",
+      "patientId": "16",
+      "doctorId": "8",
+      "date": "2025-12-30",
+      "time": "08:00",
+      "status": "Scheduled",
+      "reason": "Celiac disease management",
+      "notes": "",
+      "createdAt": "2025-12-25"
+    },
+    {
+      "id": "17",
+      "patientId": "17",
+      "doctorId": "2",
+      "date": "2025-12-30",
+      "time": "10:30",
+      "status": "Pending",
+      "reason": "AFib medication review",
+      "notes": "",
+      "createdAt": "2025-12-25"
+    },
+    {
+      "id": "18",
+      "patientId": "18",
+      "doctorId": "6",
+      "date": "2025-12-30",
+      "time": "14:00",
+      "status": "Scheduled",
+      "reason": "Endometriosis follow-up",
+      "notes": "",
+      "createdAt": "2025-12-25"
+    },
+    {
+      "id": "19",
+      "patientId": "19",
+      "doctorId": "5",
+      "date": "2025-12-31",
+      "time": "11:30",
+      "status": "Pending",
+      "reason": "Sleep study results",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "20",
+      "patientId": "20",
+      "doctorId": "7",
+      "date": "2025-12-31",
+      "time": "12:00",
+      "status": "Scheduled",
+      "reason": "Anxiety therapy session",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "21",
+      "patientId": "21",
+      "doctorId": "2",
+      "date": "2026-01-02",
+      "time": "10:00",
+      "status": "Pending",
+      "reason": "COPD cardiac evaluation",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "22",
+      "patientId": "22",
+      "doctorId": "5",
+      "date": "2026-01-02",
+      "time": "14:00",
+      "status": "Scheduled",
+      "reason": "MS treatment review",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "23",
+      "patientId": "23",
+      "doctorId": "3",
+      "date": "2026-01-03",
+      "time": "08:30",
+      "status": "Pending",
+      "reason": "Gout flare-up",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "24",
+      "patientId": "24",
+      "doctorId": "4",
+      "date": "2026-01-03",
+      "time": "10:00",
+      "status": "Scheduled",
+      "reason": "Anemia follow-up",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "25",
+      "patientId": "25",
+      "doctorId": "5",
+      "date": "2026-01-03",
+      "time": "11:30",
+      "status": "Pending",
+      "reason": "Parkinson's evaluation",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "26",
+      "patientId": "1",
+      "doctorId": "2",
+      "date": "2026-01-05",
+      "time": "10:00",
+      "status": "Scheduled",
+      "reason": "Diabetes cardiac screening",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "27",
+      "patientId": "2",
+      "doctorId": "6",
+      "date": "2026-01-05",
+      "time": "11:00",
+      "status": "Pending",
+      "reason": "Prenatal checkup - Week 24",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "28",
+      "patientId": "3",
+      "doctorId": "2",
+      "date": "2026-01-06",
+      "time": "14:00",
+      "status": "Scheduled",
+      "reason": "Stress test follow-up",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "29",
+      "patientId": "4",
+      "doctorId": "3",
+      "date": "2026-01-07",
+      "time": "08:00",
+      "status": "Pending",
+      "reason": "Joint injection therapy",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "30",
+      "patientId": "5",
+      "doctorId": "3",
+      "date": "2026-01-07",
+      "time": "09:30",
+      "status": "Scheduled",
+      "reason": "MRI results consultation",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "31",
+      "patientId": "6",
+      "doctorId": "6",
+      "date": "2026-01-08",
+      "time": "10:00",
+      "status": "Pending",
+      "reason": "PCOS hormone check",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "32",
+      "patientId": "7",
+      "doctorId": "8",
+      "date": "2026-01-08",
+      "time": "11:30",
+      "status": "Scheduled",
+      "reason": "Cancer marker blood test",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "33",
+      "patientId": "8",
+      "doctorId": "1",
+      "date": "2026-01-09",
+      "time": "09:00",
+      "status": "Pending",
+      "reason": "Eczema treatment",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "34",
+      "patientId": "9",
+      "doctorId": "8",
+      "date": "2026-01-09",
+      "time": "12:00",
+      "status": "Scheduled",
+      "reason": "Lithotripsy consultation",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "35",
+      "patientId": "10",
+      "doctorId": "1",
+      "date": "2026-01-10",
+      "time": "10:00",
+      "status": "Pending",
+      "reason": "Hair loss consultation",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "36",
+      "patientId": "11",
+      "doctorId": "1",
+      "date": "2026-01-10",
+      "time": "14:30",
+      "status": "Scheduled",
+      "reason": "Diabetic foot examination",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "37",
+      "patientId": "12",
+      "doctorId": "6",
+      "date": "2026-01-12",
+      "time": "10:00",
+      "status": "Pending",
+      "reason": "Mammogram results review",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "38",
+      "patientId": "13",
+      "doctorId": "3",
+      "date": "2026-01-12",
+      "time": "08:30",
+      "status": "Scheduled",
+      "reason": "Physical therapy progress",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "39",
+      "patientId": "14",
+      "doctorId": "5",
+      "date": "2026-01-13",
+      "time": "11:00",
+      "status": "Pending",
+      "reason": "New migraine medication",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "40",
+      "patientId": "15",
+      "doctorId": "8",
+      "date": "2026-01-13",
+      "time": "13:30",
+      "status": "Scheduled",
+      "reason": "Endoscopy follow-up",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "41",
+      "patientId": "16",
+      "doctorId": "4",
+      "date": "2026-01-14",
+      "time": "09:00",
+      "status": "Pending",
+      "reason": "Nutritional assessment",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "42",
+      "patientId": "17",
+      "doctorId": "2",
+      "date": "2026-01-14",
+      "time": "15:00",
+      "status": "Scheduled",
+      "reason": "Pacemaker evaluation",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "43",
+      "patientId": "18",
+      "doctorId": "7",
+      "date": "2026-01-15",
+      "time": "12:30",
+      "status": "Pending",
+      "reason": "Chronic pain counseling",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "44",
+      "patientId": "19",
+      "doctorId": "5",
+      "date": "2026-01-15",
+      "time": "14:00",
+      "status": "Scheduled",
+      "reason": "CPAP adjustment",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "45",
+      "patientId": "20",
+      "doctorId": "7",
+      "date": "2026-01-16",
+      "time": "16:00",
+      "status": "Pending",
+      "reason": "Medication adjustment",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "46",
+      "patientId": "21",
+      "doctorId": "4",
+      "date": "2026-01-17",
+      "time": "09:30",
+      "status": "Scheduled",
+      "reason": "Respiratory evaluation",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "47",
+      "patientId": "22",
+      "doctorId": "5",
+      "date": "2026-01-17",
+      "time": "11:00",
+      "status": "Pending",
+      "reason": "MRI brain scan",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "48",
+      "patientId": "23",
+      "doctorId": "1",
+      "date": "2026-01-19",
+      "time": "10:00",
+      "status": "Scheduled",
+      "reason": "Gout skin manifestations",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "49",
+      "patientId": "24",
+      "doctorId": "4",
+      "date": "2026-01-19",
+      "time": "14:00",
+      "status": "Pending",
+      "reason": "Blood count check",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    },
+    {
+      "id": "50",
+      "patientId": "25",
+      "doctorId": "5",
+      "date": "2026-01-20",
+      "time": "11:30",
+      "status": "Scheduled",
+      "reason": "Tremor assessment",
+      "notes": "",
+      "createdAt": "2025-12-26"
+    }
+  ],
+  "medicalRecords": [
+    {
+      "id": "1",
+      "patientId": "1",
+      "doctorId": "1",
+      "appointmentId": "1",
+      "date": "2025-12-20",
+      "diagnosis": "Atopic dermatitis - mild improvement",
+      "symptoms": "Reduced itching, skin dryness persists",
+      "treatment": "Continue topical corticosteroids, add moisturizer",
+      "notes": "Follow up in 3 weeks. Avoid hot showers.",
+      "vitals": {
+        "bloodPressure": "125/82",
+        "heartRate": "76",
+        "temperature": "36.7",
+        "weight": "78"
+      }
+    },
+    {
+      "id": "2",
+      "patientId": "2",
+      "doctorId": "6",
+      "appointmentId": "2",
+      "date": "2025-12-21",
+      "diagnosis": "Normal pregnancy - 20 weeks",
+      "symptoms": "Mild fatigue, occasional nausea",
+      "treatment": "Prenatal vitamins, folic acid supplementation",
+      "notes": "Ultrasound scheduled for week 22. All markers normal.",
+      "vitals": {
+        "bloodPressure": "115/75",
+        "heartRate": "82",
+        "temperature": "36.5",
+        "weight": "65"
+      }
+    },
+    {
+      "id": "3",
+      "patientId": "3",
+      "doctorId": "2",
+      "appointmentId": "3",
+      "date": "2025-12-22",
+      "diagnosis": "Stable coronary artery disease",
+      "symptoms": "No chest pain, occasional shortness of breath",
+      "treatment": "Continue aspirin, statin, beta-blocker",
+      "notes": "Stress test in 3 months. Maintain low-sodium diet.",
+      "vitals": {
+        "bloodPressure": "138/88",
+        "heartRate": "68",
+        "temperature": "36.6",
+        "weight": "85"
+      }
+    },
+    {
+      "id": "4",
+      "patientId": "4",
+      "doctorId": "3",
+      "appointmentId": "4",
+      "date": "2025-12-23",
+      "diagnosis": "Rheumatoid arthritis - active disease",
+      "symptoms": "Joint stiffness, swelling in hands",
+      "treatment": "Methotrexate adjustment, NSAIDs for pain",
+      "notes": "Physical therapy referral. Blood work in 2 weeks.",
+      "vitals": {
+        "bloodPressure": "120/78",
+        "heartRate": "72",
+        "temperature": "37.0",
+        "weight": "68"
+      }
+    },
+    {
+      "id": "5",
+      "patientId": "5",
+      "doctorId": "3",
+      "appointmentId": "5",
+      "date": "2025-12-24",
+      "diagnosis": "Lumbar disc herniation L4-L5",
+      "symptoms": "Lower back pain, radiating to left leg",
+      "treatment": "Physical therapy, muscle relaxants, pain management",
+      "notes": "MRI confirmed herniation. Surgery consultation if no improvement.",
+      "vitals": {
+        "bloodPressure": "130/85",
+        "heartRate": "74",
+        "temperature": "36.8",
+        "weight": "82"
+      }
+    },
+    {
+      "id": "6",
+      "patientId": "7",
+      "doctorId": "8",
+      "appointmentId": "7",
+      "date": "2025-12-26",
+      "diagnosis": "Post-prostatectomy - good recovery",
+      "symptoms": "Minor discomfort at incision site",
+      "treatment": "Continue antibiotics, remove stitches",
+      "notes": "PSA test in 1 month. Recovery progressing well.",
+      "vitals": {
+        "bloodPressure": "128/80",
+        "heartRate": "70",
+        "temperature": "36.6",
+        "weight": "75"
+      }
+    },
+    {
+      "id": "7",
+      "patientId": "8",
+      "doctorId": "4",
+      "appointmentId": null,
+      "date": "2025-11-15",
+      "diagnosis": "Asthma - well controlled",
+      "symptoms": "Occasional wheezing during exercise",
+      "treatment": "Inhaled corticosteroid daily, rescue inhaler PRN",
+      "notes": "Peak flow improving. Continue current regimen.",
+      "vitals": {
+        "bloodPressure": "112/70",
+        "heartRate": "68",
+        "temperature": "36.5",
+        "weight": "58"
+      }
+    },
+    {
+      "id": "8",
+      "patientId": "9",
+      "doctorId": "8",
+      "appointmentId": null,
+      "date": "2025-11-20",
+      "diagnosis": "Nephrolithiasis - 6mm stone left ureter",
+      "symptoms": "Severe flank pain, hematuria",
+      "treatment": "Alpha-blocker, hydration, pain management",
+      "notes": "CT scan showed stone. May require lithotripsy if no passage.",
+      "vitals": {
+        "bloodPressure": "145/92",
+        "heartRate": "88",
+        "temperature": "37.2",
+        "weight": "80"
+      }
+    },
+    {
+      "id": "9",
+      "patientId": "10",
+      "doctorId": "1",
+      "appointmentId": null,
+      "date": "2025-11-25",
+      "diagnosis": "Hypothyroidism - suboptimal control",
+      "symptoms": "Dry skin, hair thinning, fatigue",
+      "treatment": "Increase levothyroxine dose",
+      "notes": "TSH elevated. Recheck in 6 weeks.",
+      "vitals": {
+        "bloodPressure": "118/72",
+        "heartRate": "58",
+        "temperature": "36.2",
+        "weight": "70"
+      }
+    },
+    {
+      "id": "10",
+      "patientId": "11",
+      "doctorId": "2",
+      "appointmentId": null,
+      "date": "2025-12-01",
+      "diagnosis": "Type 1 Diabetes with cardiac risk",
+      "symptoms": "Occasional palpitations, well-controlled glucose",
+      "treatment": "Insulin pump adjustment, ACE inhibitor added",
+      "notes": "HbA1c 7.2%. Echocardiogram scheduled.",
+      "vitals": {
+        "bloodPressure": "135/85",
+        "heartRate": "78",
+        "temperature": "36.7",
+        "weight": "77"
+      }
+    },
+    {
+      "id": "11",
+      "patientId": "12",
+      "doctorId": "2",
+      "appointmentId": null,
+      "date": "2025-12-05",
+      "diagnosis": "Breast cancer survivor - NED",
+      "symptoms": "No new symptoms, anxiety about recurrence",
+      "treatment": "Continue tamoxifen, annual mammogram",
+      "notes": "3 years post-treatment. Referred to support group.",
+      "vitals": {
+        "bloodPressure": "122/78",
+        "heartRate": "72",
+        "temperature": "36.6",
+        "weight": "64"
+      }
+    },
+    {
+      "id": "12",
+      "patientId": "13",
+      "doctorId": "3",
+      "appointmentId": null,
+      "date": "2025-12-10",
+      "diagnosis": "ACL reconstruction - 8 weeks post-op",
+      "symptoms": "Knee stiffness, mild swelling after PT",
+      "treatment": "Continue physical therapy, ice after exercises",
+      "notes": "ROM improving. Target full extension by week 12.",
+      "vitals": {
+        "bloodPressure": "120/75",
+        "heartRate": "64",
+        "temperature": "36.5",
+        "weight": "79"
+      }
+    },
+    {
+      "id": "13",
+      "patientId": "14",
+      "doctorId": "5",
+      "appointmentId": null,
+      "date": "2025-12-12",
+      "diagnosis": "Chronic migraine with aura",
+      "symptoms": "3-4 episodes per week, visual disturbances",
+      "treatment": "Topiramate prophylaxis, sumatriptan for acute",
+      "notes": "Keep headache diary. Consider Botox if no improvement.",
+      "vitals": {
+        "bloodPressure": "115/70",
+        "heartRate": "66",
+        "temperature": "36.4",
+        "weight": "62"
+      }
+    },
+    {
+      "id": "14",
+      "patientId": "15",
+      "doctorId": "8",
+      "appointmentId": null,
+      "date": "2025-12-15",
+      "diagnosis": "Peptic ulcer disease - H. pylori positive",
+      "symptoms": "Epigastric pain, bloating, nausea",
+      "treatment": "Triple therapy for H. pylori, PPI continuation",
+      "notes": "Avoid NSAIDs. Repeat endoscopy in 8 weeks.",
+      "vitals": {
+        "bloodPressure": "125/80",
+        "heartRate": "74",
+        "temperature": "36.7",
+        "weight": "73"
+      }
+    },
+    {
+      "id": "15",
+      "patientId": "16",
+      "doctorId": "8",
+      "appointmentId": null,
+      "date": "2025-12-18",
+      "diagnosis": "Celiac disease - well managed",
+      "symptoms": "No GI symptoms on gluten-free diet",
+      "treatment": "Continue strict gluten-free diet, vitamin supplements",
+      "notes": "TTG antibodies normalizing. Annual scope recommended.",
+      "vitals": {
+        "bloodPressure": "110/68",
+        "heartRate": "62",
+        "temperature": "36.5",
+        "weight": "55"
+      }
+    },
+    {
+      "id": "16",
+      "patientId": "17",
+      "doctorId": "2",
+      "appointmentId": null,
+      "date": "2025-12-19",
+      "diagnosis": "Atrial fibrillation - rate controlled",
+      "symptoms": "Occasional palpitations, no syncope",
+      "treatment": "Warfarin, metoprolol, digoxin",
+      "notes": "INR 2.4 - therapeutic. Continue current regimen.",
+      "vitals": {
+        "bloodPressure": "132/82",
+        "heartRate": "72",
+        "temperature": "36.6",
+        "weight": "81"
+      }
+    },
+    {
+      "id": "17",
+      "patientId": "18",
+      "doctorId": "6",
+      "appointmentId": null,
+      "date": "2025-12-20",
+      "diagnosis": "Endometriosis - moderate symptoms",
+      "symptoms": "Pelvic pain, heavy periods",
+      "treatment": "GnRH agonist therapy, NSAIDs for pain",
+      "notes": "Consider laparoscopy if no improvement in 3 months.",
+      "vitals": {
+        "bloodPressure": "118/74",
+        "heartRate": "70",
+        "temperature": "36.8",
+        "weight": "63"
+      }
+    },
+    {
+      "id": "18",
+      "patientId": "19",
+      "doctorId": "5",
+      "appointmentId": null,
+      "date": "2025-12-21",
+      "diagnosis": "Obstructive sleep apnea - moderate",
+      "symptoms": "Excessive daytime sleepiness, snoring",
+      "treatment": "CPAP therapy, weight management",
+      "notes": "AHI improved from 28 to 5 with CPAP. Continue use.",
+      "vitals": {
+        "bloodPressure": "140/90",
+        "heartRate": "76",
+        "temperature": "36.7",
+        "weight": "95"
+      }
+    },
+    {
+      "id": "19",
+      "patientId": "20",
+      "doctorId": "7",
+      "appointmentId": null,
+      "date": "2025-12-22",
+      "diagnosis": "Generalized anxiety disorder",
+      "symptoms": "Excessive worry, insomnia, restlessness",
+      "treatment": "SSRI therapy, weekly CBT sessions",
+      "notes": "GAD-7 score improving. Continue current approach.",
+      "vitals": {
+        "bloodPressure": "122/78",
+        "heartRate": "82",
+        "temperature": "36.5",
+        "weight": "60"
+      }
+    },
+    {
+      "id": "20",
+      "patientId": "21",
+      "doctorId": "2",
+      "appointmentId": null,
+      "date": "2025-12-23",
+      "diagnosis": "COPD with cor pulmonale",
+      "symptoms": "Dyspnea on exertion, productive cough",
+      "treatment": "Long-acting bronchodilators, home oxygen 2L/min",
+      "notes": "FEV1 45% predicted. Pulmonary rehab referral.",
+      "vitals": {
+        "bloodPressure": "145/88",
+        "heartRate": "92",
+        "temperature": "36.9",
+        "weight": "72"
+      }
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": "1",
+      "patientId": "1",
+      "doctorId": "1",
+      "medicalRecordId": "1",
+      "date": "2025-12-20",
+      "medications": [
+        {
+          "name": "Hydrocortisone Cream 1%",
+          "dosage": "Apply twice daily",
+          "duration": "3 weeks",
+          "instructions": "Apply thin layer to affected areas after bathing"
+        },
+        {
+          "name": "Cetirizine 10mg",
+          "dosage": "1 tablet daily",
+          "duration": "2 weeks",
+          "instructions": "Take at bedtime for itching relief"
+        },
+        {
+          "name": "CeraVe Moisturizing Cream",
+          "dosage": "Apply 3 times daily",
+          "duration": "Ongoing",
+          "instructions": "Apply generously to all dry areas"
+        }
+      ],
+      "notes": "Avoid hot showers and harsh soaps",
+      "status": "Active"
+    },
+    {
+      "id": "2",
+      "patientId": "2",
+      "doctorId": "6",
+      "medicalRecordId": "2",
+      "date": "2025-12-21",
+      "medications": [
+        {
+          "name": "Prenatal Vitamins",
+          "dosage": "1 tablet daily",
+          "duration": "Until delivery",
+          "instructions": "Take with breakfast"
+        },
+        {
+          "name": "Folic Acid 400mcg",
+          "dosage": "1 tablet daily",
+          "duration": "Until delivery",
+          "instructions": "Take in the morning"
+        },
+        {
+          "name": "Iron Supplement 65mg",
+          "dosage": "1 tablet daily",
+          "duration": "Until delivery",
+          "instructions": "Take with vitamin C for better absorption"
+        }
+      ],
+      "notes": "Stay hydrated, avoid raw fish and soft cheeses",
+      "status": "Active"
+    },
+    {
+      "id": "3",
+      "patientId": "3",
+      "doctorId": "2",
+      "medicalRecordId": "3",
+      "date": "2025-12-22",
+      "medications": [
+        {
+          "name": "Aspirin 81mg",
+          "dosage": "1 tablet daily",
+          "duration": "Ongoing",
+          "instructions": "Take with food"
+        },
+        {
+          "name": "Atorvastatin 40mg",
+          "dosage": "1 tablet at bedtime",
+          "duration": "Ongoing",
+          "instructions": "Take at night for best effect"
+        },
+        {
+          "name": "Metoprolol 50mg",
+          "dosage": "1 tablet twice daily",
+          "duration": "Ongoing",
+          "instructions": "Do not stop suddenly"
+        },
+        {
+          "name": "Lisinopril 10mg",
+          "dosage": "1 tablet daily",
+          "duration": "Ongoing",
+          "instructions": "Monitor for cough or swelling"
+        }
+      ],
+      "notes": "Low sodium diet, regular exercise recommended",
+      "status": "Active"
+    },
+    {
+      "id": "4",
+      "patientId": "4",
+      "doctorId": "3",
+      "medicalRecordId": "4",
+      "date": "2025-12-23",
+      "medications": [
+        {
+          "name": "Methotrexate 15mg",
+          "dosage": "Once weekly",
+          "duration": "Ongoing",
+          "instructions": "Take on same day each week with folic acid"
+        },
+        {
+          "name": "Folic Acid 1mg",
+          "dosage": "1 tablet daily except MTX day",
+          "duration": "Ongoing",
+          "instructions": "Skip on methotrexate day"
+        },
+        {
+          "name": "Naproxen 500mg",
+          "dosage": "1 tablet twice daily as needed",
+          "duration": "2 weeks",
+          "instructions": "Take with food for pain relief"
+        }
+      ],
+      "notes": "Avoid alcohol, report any infections immediately",
+      "status": "Active"
+    },
+    {
+      "id": "5",
+      "patientId": "5",
+      "doctorId": "3",
+      "medicalRecordId": "5",
+      "date": "2025-12-24",
+      "medications": [
+        {
+          "name": "Cyclobenzaprine 10mg",
+          "dosage": "1 tablet 3 times daily",
+          "duration": "2 weeks",
+          "instructions": "May cause drowsiness"
+        },
+        {
+          "name": "Ibuprofen 600mg",
+          "dosage": "1 tablet 3 times daily with food",
+          "duration": "2 weeks",
+          "instructions": "Take with meals"
+        },
+        {
+          "name": "Gabapentin 300mg",
+          "dosage": "1 tablet 3 times daily",
+          "duration": "4 weeks",
+          "instructions": "Increase gradually as directed"
+        }
+      ],
+      "notes": "Physical therapy essential for recovery",
+      "status": "Active"
+    },
+    {
+      "id": "6",
+      "patientId": "7",
+      "doctorId": "8",
+      "medicalRecordId": "6",
+      "date": "2025-12-26",
+      "medications": [
+        {
+          "name": "Ciprofloxacin 500mg",
+          "dosage": "1 tablet twice daily",
+          "duration": "7 days",
+          "instructions": "Complete full course"
+        },
+        {
+          "name": "Acetaminophen 500mg",
+          "dosage": "1-2 tablets every 6 hours as needed",
+          "duration": "1 week",
+          "instructions": "Do not exceed 4g per day"
+        }
+      ],
+      "notes": "Keep incision clean and dry",
+      "status": "Active"
+    },
+    {
+      "id": "7",
+      "patientId": "8",
+      "doctorId": "4",
+      "medicalRecordId": "7",
+      "date": "2025-11-15",
+      "medications": [
+        {
+          "name": "Fluticasone Inhaler 250mcg",
+          "dosage": "2 puffs twice daily",
+          "duration": "Ongoing",
+          "instructions": "Rinse mouth after use"
+        },
+        {
+          "name": "Albuterol Inhaler",
+          "dosage": "2 puffs as needed",
+          "duration": "Ongoing",
+          "instructions": "Use before exercise or for rescue"
+        },
+        {
+          "name": "Montelukast 10mg",
+          "dosage": "1 tablet at bedtime",
+          "duration": "Ongoing",
+          "instructions": "Take daily for prevention"
+        }
+      ],
+      "notes": "Avoid triggers, carry rescue inhaler always",
+      "status": "Active"
+    },
+    {
+      "id": "8",
+      "patientId": "9",
+      "doctorId": "8",
+      "medicalRecordId": "8",
+      "date": "2025-11-20",
+      "medications": [
+        {
+          "name": "Tamsulosin 0.4mg",
+          "dosage": "1 capsule daily",
+          "duration": "4 weeks",
+          "instructions": "Take 30 minutes after same meal daily"
+        },
+        {
+          "name": "Ketorolac 10mg",
+          "dosage": "1 tablet every 6 hours as needed",
+          "duration": "5 days",
+          "instructions": "For severe pain only"
+        }
+      ],
+      "notes": "Drink 2-3 liters of water daily, strain urine",
+      "status": "Active"
+    },
+    {
+      "id": "9",
+      "patientId": "10",
+      "doctorId": "1",
+      "medicalRecordId": "9",
+      "date": "2025-11-25",
+      "medications": [
+        {
+          "name": "Levothyroxine 75mcg",
+          "dosage": "1 tablet daily on empty stomach",
+          "duration": "Ongoing",
+          "instructions": "Take 30-60 min before breakfast"
+        },
+        {
+          "name": "Biotin 5000mcg",
+          "dosage": "1 tablet daily",
+          "duration": "3 months",
+          "instructions": "For hair and nail health"
+        }
+      ],
+      "notes": "Avoid calcium supplements within 4 hours of thyroid medication",
+      "status": "Active"
+    },
+    {
+      "id": "10",
+      "patientId": "11",
+      "doctorId": "2",
+      "medicalRecordId": "10",
+      "date": "2025-12-01",
+      "medications": [
+        {
+          "name": "Insulin Lispro",
+          "dosage": "Per pump settings",
+          "duration": "Ongoing",
+          "instructions": "Adjust based on glucose readings"
+        },
+        {
+          "name": "Lisinopril 5mg",
+          "dosage": "1 tablet daily",
+          "duration": "Ongoing",
+          "instructions": "For kidney protection"
+        },
+        {
+          "name": "Atorvastatin 20mg",
+          "dosage": "1 tablet at bedtime",
+          "duration": "Ongoing",
+          "instructions": "For cardiovascular protection"
+        }
+      ],
+      "notes": "Check glucose 4 times daily, report hypoglycemia",
+      "status": "Active"
+    },
+    {
+      "id": "11",
+      "patientId": "14",
+      "doctorId": "5",
+      "medicalRecordId": "13",
+      "date": "2025-12-12",
+      "medications": [
+        {
+          "name": "Topiramate 50mg",
+          "dosage": "1 tablet twice daily",
+          "duration": "Ongoing",
+          "instructions": "Increase to 100mg after 2 weeks"
+        },
+        {
+          "name": "Sumatriptan 50mg",
+          "dosage": "1 tablet at onset of migraine",
+          "duration": "As needed",
+          "instructions": "May repeat once after 2 hours, max 2/day"
+        },
+        {
+          "name": "Metoclopramide 10mg",
+          "dosage": "1 tablet with sumatriptan",
+          "duration": "As needed",
+          "instructions": "For nausea during migraine"
+        }
+      ],
+      "notes": "Identify and avoid triggers, adequate sleep important",
+      "status": "Active"
+    },
+    {
+      "id": "12",
+      "patientId": "15",
+      "doctorId": "8",
+      "medicalRecordId": "14",
+      "date": "2025-12-15",
+      "medications": [
+        {
+          "name": "Omeprazole 40mg",
+          "dosage": "1 capsule twice daily",
+          "duration": "8 weeks",
+          "instructions": "Take 30 min before meals"
+        },
+        {
+          "name": "Amoxicillin 1000mg",
+          "dosage": "1 tablet twice daily",
+          "duration": "14 days",
+          "instructions": "Take with food"
+        },
+        {
+          "name": "Clarithromycin 500mg",
+          "dosage": "1 tablet twice daily",
+          "duration": "14 days",
+          "instructions": "Complete full course for H. pylori"
+        }
+      ],
+      "notes": "Avoid alcohol, NSAIDs, and spicy foods during treatment",
+      "status": "Active"
+    },
+    {
+      "id": "13",
+      "patientId": "17",
+      "doctorId": "2",
+      "medicalRecordId": "16",
+      "date": "2025-12-19",
+      "medications": [
+        {
+          "name": "Warfarin 5mg",
+          "dosage": "1 tablet daily",
+          "duration": "Ongoing",
+          "instructions": "Take at same time daily, monitor INR"
+        },
+        {
+          "name": "Metoprolol 50mg",
+          "dosage": "1 tablet twice daily",
+          "duration": "Ongoing",
+          "instructions": "For rate control"
+        },
+        {
+          "name": "Digoxin 0.125mg",
+          "dosage": "1 tablet daily",
+          "duration": "Ongoing",
+          "instructions": "Check pulse before taking"
+        }
+      ],
+      "notes": "Regular INR checks, consistent vitamin K intake",
+      "status": "Active"
+    },
+    {
+      "id": "14",
+      "patientId": "20",
+      "doctorId": "7",
+      "medicalRecordId": "19",
+      "date": "2025-12-22",
+      "medications": [
+        {
+          "name": "Sertraline 50mg",
+          "dosage": "1 tablet daily",
+          "duration": "Ongoing",
+          "instructions": "Take in the morning"
+        },
+        {
+          "name": "Hydroxyzine 25mg",
+          "dosage": "1 tablet at bedtime as needed",
+          "duration": "4 weeks",
+          "instructions": "For severe anxiety or insomnia"
+        }
+      ],
+      "notes": "Continue weekly therapy sessions, practice relaxation techniques",
+      "status": "Active"
+    },
+    {
+      "id": "15",
+      "patientId": "21",
+      "doctorId": "2",
+      "medicalRecordId": "20",
+      "date": "2025-12-23",
+      "medications": [
+        {
+          "name": "Tiotropium 18mcg",
+          "dosage": "1 inhalation daily",
+          "duration": "Ongoing",
+          "instructions": "Use HandiHaler device"
+        },
+        {
+          "name": "Formoterol/Budesonide Inhaler",
+          "dosage": "2 puffs twice daily",
+          "duration": "Ongoing",
+          "instructions": "Rinse mouth after use"
+        },
+        {
+          "name": "Prednisone 10mg",
+          "dosage": "1 tablet daily for exacerbations",
+          "duration": "As needed",
+          "instructions": "Use during flare-ups only"
+        },
+        {
+          "name": "Oxygen Therapy",
+          "dosage": "2L/min via nasal cannula",
+          "duration": "Ongoing",
+          "instructions": "Use during sleep and exertion"
+        }
+      ],
+      "notes": "Smoking cessation critical, flu vaccine annually",
+      "status": "Active"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "1",
+      "userId": "3",
+      "type": "appointment",
+      "title": "Appointment Confirmed",
+      "message": "Your appointment with Dr. Sara Mohamed on Jan 5 at 10:00 AM has been confirmed.",
+      "read": false,
+      "createdAt": "2025-12-26T10:00:00"
+    },
+    {
+      "id": "2",
+      "userId": "2",
+      "type": "appointment",
+      "title": "New Appointment Request",
+      "message": "Hussein Nabil has requested an appointment for cardiac screening.",
+      "read": false,
+      "createdAt": "2025-12-26T09:30:00"
+    },
+    {
+      "id": "3",
+      "userId": "12",
+      "type": "reminder",
+      "title": "Medication Reminder",
+      "message": "Remember to take your prenatal vitamins today.",
+      "read": true,
+      "createdAt": "2025-12-26T08:00:00"
+    },
+    {
+      "id": "4",
+      "userId": "4",
+      "type": "appointment",
+      "title": "Appointment Tomorrow",
+      "message": "Reminder: You have an appointment with Dr. Khaled Ibrahim tomorrow at 8:30 AM.",
+      "read": false,
+      "createdAt": "2025-12-26T14:00:00"
+    },
+    {
+      "id": "5",
+      "userId": "6",
+      "type": "result",
+      "title": "Lab Results Available",
+      "message": "Your recent blood work results are now available. Please schedule a follow-up.",
+      "read": false,
+      "createdAt": "2025-12-25T16:00:00"
+    },
+    {
+      "id": "6",
+      "userId": "1",
+      "type": "system",
+      "title": "System Maintenance",
+      "message": "Scheduled maintenance on Dec 28 from 2-4 AM. Services may be temporarily unavailable.",
+      "read": true,
+      "createdAt": "2025-12-24T12:00:00"
+    },
+    {
+      "id": "7",
+      "userId": "2",
+      "type": "appointment",
+      "title": "Appointment Cancelled",
+      "message": "Yasmin Adel has cancelled her appointment scheduled for Dec 25.",
+      "read": true,
+      "createdAt": "2025-12-24T10:00:00"
+    },
+    {
+      "id": "8",
+      "userId": "13",
+      "type": "reminder",
+      "title": "Follow-up Due",
+      "message": "Your 3-month follow-up with Dr. Ahmed Hassan is due. Please schedule an appointment.",
+      "read": false,
+      "createdAt": "2025-12-26T11:00:00"
+    },
+    {
+      "id": "9",
+      "userId": "7",
+      "type": "prescription",
+      "title": "Prescription Ready",
+      "message": "Your prescription for Topiramate is ready for pickup at the pharmacy.",
+      "read": false,
+      "createdAt": "2025-12-25T14:00:00"
+    },
+    {
+      "id": "10",
+      "userId": "3",
+      "type": "result",
+      "title": "ECG Results Normal",
+      "message": "Your recent ECG results are within normal range. No further action needed.",
+      "read": true,
+      "createdAt": "2025-12-23T15:00:00"
+    },
+    {
+      "id": "11",
+      "userId": "8",
+      "type": "appointment",
+      "title": "New Appointment Request",
+      "message": "Salma Fathy has requested a consultation for thyroid-related issues.",
+      "read": false,
+      "createdAt": "2025-12-26T13:00:00"
+    },
+    {
+      "id": "12",
+      "userId": "15",
+      "type": "reminder",
+      "title": "Prescription Refill",
+      "message": "Your Methotrexate prescription needs to be refilled. Contact the clinic.",
+      "read": false,
+      "createdAt": "2025-12-26T09:00:00"
+    },
+    {
+      "id": "13",
+      "userId": "4",
+      "type": "appointment",
+      "title": "Schedule Change",
+      "message": "Dr. Sara Mohamed has rescheduled your appointment to Jan 6 at 2:00 PM.",
+      "read": false,
+      "createdAt": "2025-12-25T11:00:00"
+    },
+    {
+      "id": "14",
+      "userId": "1",
+      "type": "system",
+      "title": "New Patient Registration",
+      "message": "5 new patients registered this week. Review pending approvals.",
+      "read": false,
+      "createdAt": "2025-12-26T08:30:00"
+    },
+    {
+      "id": "15",
+      "userId": "9",
+      "type": "result",
+      "title": "MRI Results Available",
+      "message": "Your lumbar MRI results are ready. Dr. Khaled will discuss at your next visit.",
+      "read": false,
+      "createdAt": "2025-12-24T16:30:00"
+    }
+  ]
+}
